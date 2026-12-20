@@ -61,4 +61,6 @@ For a serial run inside MATLAB, run `Code/main.m`. Results go to `Output/forecas
 
 ## Research and data use
 
+The Bloomberg implied-volatility surface and files that embed it are licensed and not included. [`DATA_ACCESS.md`](DATA_ACCESS.md) explains how to obtain them and rebuild the pipeline.
+
 This is an academic research project. Review each source's terms before redistributing any input data. Coverage, missing observations, publication timing and the data-treatment decisions are described in the data documentation and the report; keep those caveats in mind when interpreting results.
